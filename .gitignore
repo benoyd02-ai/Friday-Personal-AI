@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+friday-notes.txt
+*.log
+.env
+Models/
